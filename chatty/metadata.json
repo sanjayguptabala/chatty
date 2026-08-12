@@ -1,0 +1,6 @@
+{
+  "name": "Chatty",
+  "description": "A real-time chat application featuring direct messaging, group channels, rich media sharing, online presence, and responsive UI.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
